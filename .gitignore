@@ -1,0 +1,9 @@
+cloudflared.exe
+*.exe
+.env
+.env.*
+*.log
+.venv/
+.uv-cache/
+__pycache__/
+node_modules/
