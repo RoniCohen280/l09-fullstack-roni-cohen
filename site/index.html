@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa di Roni | התפריט שלנו</title>
+<style>
+*{box-sizing:border-box}
+:root{--wine:#792538;--olive:#515c36;--line:#d7c9aa}
+body{margin:0;background:#fcf7e9;color:#372c21;font:16px/1.6 Arial,sans-serif;text-align:center}
+header,main,footer{width:min(1120px,92%);margin:auto}
+header{padding-top:24px;color:var(--wine)}
+.italian{font: bold 12px Georgia,serif;letter-spacing:.26em;color:var(--olive)}
+h1,h2,h3{font-family:"Times New Roman",serif;margin:0;color:var(--wine);line-height:1.12}
+h1{font-size:clamp(49px,9vw,100px);font-weight:400;letter-spacing:-.055em}
+h1 i{font-size:.8em}
+.land{display:block;width:100%;height:clamp(92px,11vw,132px);border-bottom:1px solid var(--olive)}
+h2{font-size:36px}
+.menu-title{display:flex;align-items:center;justify-content:center;gap:18px;margin:25px 0 8px}
+.menu-title:before,.menu-title:after{content:"";width:64px;height:4px;border-block:1px solid var(--line)}
+.grid{display:grid}
+article{padding:12px 5% 24px;display:flex;flex-direction:column;align-items:center}
+article+article{border-top:1px solid var(--line)}
+.food{width:min(100%,300px);filter:drop-shadow(0 7px 4px #65361120)}
+h3{font-size:29px;margin:10px 0 0}
+p{margin:8px auto}
+article p{max-width:29ch;flex:1}
+.price{font:bold 23px Georgia;color:var(--olive);margin:6px 0 15px}
+button{font: bold 16px Arial;color:#fffaf0;background:var(--wine);border:none;border-radius:30px;padding:13px 26px;cursor:pointer}
+button:hover{background:var(--olive)}
+button:disabled{opacity:.65;cursor:wait}
+output{color:var(--olive);font-weight:bold;margin-top:9px}
+output:empty{margin:0}
+aside,footer{font-size:14px;color:var(--olive)}
+aside{padding:8px 0 20px}
+.agent{border-block:1px solid var(--line);padding:26px 5%;background:#f3efdc}
+.agent h2{font-size:28px}
+.agent p{max-width:65ch}
+ul{display:flex;gap:8px 28px;flex-wrap:wrap;justify-content:center;padding:0;list-style:none;color:var(--olive);font-weight:bold}
+li:before{content:"✦";margin-left:8px}
+footer{padding:20px 0}
+@media(min-width:800px){
+.grid{grid-template-columns:repeat(3,1fr);margin-top:20px}
+article+article{border-top:0;border-right:1px solid var(--line)}
+article{padding-block:0 12px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="italian" lang="it" dir="ltr">TRATTORIA DI CAMPAGNA</div>
+<h1 dir="ltr" lang="it">Casa <i>di</i> Roni</h1>
+<svg class="land" viewBox="0 0 1100 140" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+ <g id="tree" fill="#4d5c36"><path d="M0 0Q-16-5 0-87Q17-5 0 0"/><path d="M0 5V-60" stroke="#354325" stroke-width="2"/></g>
+ <pattern id="rows" width="12" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M1 0V10" stroke="#657043" stroke-width="3"/></pattern>
+</defs>
+<circle cx="600" cy="66" r="47" fill="#e5ae62"/>
+<path fill="#ddd6ac" d="M0 60Q90 23 310 84T720 70T1100 60V140H0"/>
+<path fill="#b8bb87" d="M0 110Q210 30 430 96T820 91T1100 44V140H0"/>
+<use href="#tree" x="444" y="110"/><use href="#tree" x="467" y="102"/><use href="#tree" x="652" y="113"/>
+<g stroke="#61472e" stroke-width="2" fill="#ffedbf">
+<path d="M488 108V69H600V80H630V110Z"/><path d="M537 95V44H579V95"/>
+<path fill="#a4472d" d="M479 72L501 56H537V72ZM528 46L556 28L588 46ZM579 66H615L638 81H579Z"/>
+<path fill="#514629" d="M548 67V54H552V67ZM566 67V54H570V67ZM550 103V87A8 8 0 0 1 566 87V103ZM500 89V79H506V89ZM518 89V79H524V89ZM602 96V87H608V96Z"/>
+</g>
+<path fill="#939c62" d="M0 50Q230 158 449 105Q566 83 730 121L1100 60V140H0"/>
+<path fill="url(#rows)" d="M0 50Q230 158 449 105L560 140H0"/>
+<path fill="#596539" d="M560 140Q860 62 1100 113V140Z"/>
+<path fill="#f8e1a3" d="M551 99Q486 107 540 118Q571 126 472 140H540Q602 122 552 114Q514 108 561 99"/>
+<g fill="none" stroke="#555839" stroke-width="2"><path d="M370 35q8-3 14 4q5-9 14-8M405 19q6-2 10 4q4-6 10-5"/></g>
+</svg>
+</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<radialGradient id="ceramic"><stop stop-color="#fffef5"/><stop offset=".72" stop-color="#eee3cb"/><stop offset=".79" stop-color="#fffdf4"/><stop offset="1" stop-color="#efe3c8"/></radialGradient>
+<radialGradient id="gold" cy=".3"><stop stop-color="#fff0ab"/><stop offset="1" stop-color="#d89436"/></radialGradient>
+<g id="plate" stroke="#818354"><ellipse cx="150" cy="107" rx="135" ry="84" fill="#cfc0a3"/><ellipse cx="150" cy="102" rx="136" ry="84" fill="url(#ceramic)"/><g fill="none"><ellipse cx="150" cy="102" rx="128" ry="77" stroke-width="3" stroke-dasharray="2 5"/><ellipse cx="150" cy="102" rx="119" ry="72"/></g></g>
+<g id="leaf"><path fill="#56772f" d="M0 0Q-2-25 36-21Q28 5 0 0"/><path stroke="#acc05e" fill="none" d="M0 0L30-18M12-7L14-16M18-11L26-10"/></g>
+<g id="crumb" fill="#839637" stroke="#475726"><path d="M0 0l6-3 3 5-7 2Z"/><circle cx="13" cy="-5" r="2"/></g>
+</defs>
+</svg>
+<main>
+<section aria-labelledby="menu">
+<h2 class="menu-title" id="menu">התפריט שלנו</h2>
+<div class="grid">
+<article>
+<svg class="food" viewBox="0 0 300 205" role="img" aria-label="רביולי זהובים עם אגוזי מלך ועלי מרווה">
+<defs>
+<g id="ravioli" stroke="#b87a2d">
+<rect x="-34" y="-23" width="68" height="46" rx="6" fill="#f5c45e" stroke-width="4" stroke-dasharray="2 4"/>
+<ellipse rx="25" ry="17" fill="url(#gold)"/>
+<path d="M-17-6Q-9-15 6-12" stroke="#fff6c4" fill="none" stroke-width="3"/>
+</g>
+<g id="walnut" fill="#b7723b" stroke="#763f1e"><path d="M0 0q-9-6-2-11q2-8 9-3q10-2 8 6Q18 2 9 0Q5 5 0 0"/><path fill="none" d="M0-9l5 3 2-8M9 0l-1-7 6-3"/></g>
+</defs>
+<use href="#plate"/>
+<ellipse cx="150" cy="105" rx="99" ry="55" fill="#edbd57" opacity=".46"/>
+<use href="#ravioli" transform="translate(100 78) rotate(-23)"/>
+<use href="#ravioli" transform="translate(167 66) rotate(12)"/>
+<use href="#ravioli" transform="translate(213 103) rotate(32)"/>
+<use href="#ravioli" transform="translate(93 124) rotate(26)"/>
+<use href="#ravioli" transform="translate(164 137) rotate(-13)"/>
+<use href="#ravioli" transform="translate(148 99) rotate(-18)"/>
+<use href="#leaf" transform="translate(140 93) rotate(-90)"/><use href="#leaf" x="141" y="93"/>
+<use href="#walnut" x="76" y="102"/><use href="#walnut" x="177" y="90"/><use href="#walnut" x="130" y="145"/><use href="#walnut" x="204" y="130"/><use href="#walnut" x="119" y="66"/>
+</svg>
+<h3>רביולי אגוזי מלך</h3>
+<p>כיסוני פסטה במילוי ריקוטה ואגוזי מלך, בחמאה חומה עם עלי מרווה פריכים.</p>
+<div class="price">₪78</div>
+<button data-dish="1">יש בזה אגוזים?</button>
+<output aria-live="polite"></output>
+</article>
+<article>
+<svg class="food" viewBox="0 0 300 205" role="img" aria-label="ספגטי ברוטב עגבניות עם בזיליקום">
+<use href="#plate"/>
+<ellipse cx="150" cy="109" rx="101" ry="54" fill="#a5361e"/>
+<g fill="none">
+<ellipse cx="146" cy="125" rx="83" ry="26" transform="rotate(14 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="146" cy="125" rx="83" ry="26" transform="rotate(14 150 100)" stroke="#ffb345" stroke-width="5"/>
+<ellipse cx="156" cy="121" rx="81" ry="26" transform="rotate(8 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="156" cy="121" rx="81" ry="26" transform="rotate(8 150 100)" stroke="#e66a23" stroke-width="5"/>
+<ellipse cx="157" cy="117" rx="79" ry="26" transform="rotate(-6 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="157" cy="117" rx="79" ry="26" transform="rotate(-6 150 100)" stroke="#ffc566" stroke-width="5"/>
+<ellipse cx="148" cy="113" rx="77" ry="26" transform="rotate(-14 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="148" cy="113" rx="77" ry="26" transform="rotate(-14 150 100)" stroke="#ffb345" stroke-width="5"/>
+<ellipse cx="137" cy="109" rx="75" ry="26" transform="rotate(-9 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="137" cy="109" rx="75" ry="26" transform="rotate(-9 150 100)" stroke="#e66a23" stroke-width="5"/>
+<ellipse cx="134" cy="105" rx="73" ry="26" transform="rotate(4 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="134" cy="105" rx="73" ry="26" transform="rotate(4 150 100)" stroke="#ffc566" stroke-width="5"/>
+<ellipse cx="143" cy="101" rx="71" ry="26" transform="rotate(13 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="143" cy="101" rx="71" ry="26" transform="rotate(13 150 100)" stroke="#ffb345" stroke-width="5"/>
+<ellipse cx="154" cy="97" rx="69" ry="26" transform="rotate(11 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="154" cy="97" rx="69" ry="26" transform="rotate(11 150 100)" stroke="#e66a23" stroke-width="5"/>
+<ellipse cx="158" cy="93" rx="67" ry="26" transform="rotate(-2 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="158" cy="93" rx="67" ry="26" transform="rotate(-2 150 100)" stroke="#ffc566" stroke-width="5"/>
+<ellipse cx="151" cy="89" rx="65" ry="26" transform="rotate(-13 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="151" cy="89" rx="65" ry="26" transform="rotate(-13 150 100)" stroke="#ffb345" stroke-width="5"/>
+<ellipse cx="139" cy="85" rx="63" ry="26" transform="rotate(-12 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="139" cy="85" rx="63" ry="26" transform="rotate(-12 150 100)" stroke="#e66a23" stroke-width="5"/>
+<ellipse cx="134" cy="81" rx="61" ry="26" transform="rotate(0 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="134" cy="81" rx="61" ry="26" transform="rotate(0 150 100)" stroke="#ffc566" stroke-width="5"/>
+<ellipse cx="140" cy="77" rx="59" ry="26" transform="rotate(12 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="140" cy="77" rx="59" ry="26" transform="rotate(12 150 100)" stroke="#ffb345" stroke-width="5"/>
+<ellipse cx="151" cy="73" rx="57" ry="26" transform="rotate(13 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="151" cy="73" rx="57" ry="26" transform="rotate(13 150 100)" stroke="#e66a23" stroke-width="5"/>
+<ellipse cx="158" cy="69" rx="55" ry="26" transform="rotate(2 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="158" cy="69" rx="55" ry="26" transform="rotate(2 150 100)" stroke="#ffc566" stroke-width="5"/>
+<ellipse cx="154" cy="65" rx="53" ry="26" transform="rotate(-11 150 100)" stroke="#a5361e" stroke-width="10"/><ellipse cx="154" cy="65" rx="53" ry="26" transform="rotate(-11 150 100)" stroke="#ffb345" stroke-width="5"/>
+</g>
+<g fill="#c7391b" stroke="#942d19">
+<path d="M85 88Q88 60 124 59T186 61Q224 68 210 84T178 85Q162 116 142 91T112 98Q90 112 85 88"/>
+<circle cx="209" cy="118" r="15"/><circle cx="89" cy="125" r="13"/>
+</g>
+<path stroke="#ff9662" stroke-width="4" fill="none" d="M200 115q2-7 11-7M81 124q1-7 10-7M104 76l12-6"/>
+<use href="#leaf" x="150" y="73"/><use href="#leaf" transform="translate(150 73) rotate(-112)"/><use href="#leaf" transform="translate(150 73) rotate(-55)"/>
+<path stroke="#fff2c0" stroke-width="3" d="M108 84l11 4M178 74l7 3M139 111l-9 4M167 92l7-6M118 134l10 2M191 139l-9 4"/>
+</svg>
+<h3>פסטה ברוטב עגבניות</h3>
+<p>ספגטי ברוטב עגבניות צלויות בבישול איטי, עם שום, שמן זית ובזיליקום טרי.</p>
+<div class="price">₪64</div>
+<button data-dish="2">יש בזה אגוזים?</button>
+<output aria-live="polite"></output>
+</article>
+<article>
+<svg class="food" viewBox="0 0 300 205" role="img" aria-label="פרוסת טירמיסו בשכבות קרם פיסטוק וקפה">
+<use href="#plate"/>
+<path fill="#ffebb2" d="M63 62L174 92L239 56V128L174 160L63 129Z"/>
+<g transform="translate(0 0)"><path fill="#854624" d="M63 80l111 30 65-36v14l-65 36-111-30Z"/><path fill="#b3bd59" d="M63 70l111 30 65-36v8l-65 36-111-30Z"/></g><g transform="translate(0 32)"><path fill="#854624" d="M63 80l111 30 65-36v14l-65 36-111-30Z"/><path fill="#b3bd59" d="M63 70l111 30 65-36v8l-65 36-111-30Z"/></g>
+<path fill="#6f451d" opacity=".22" d="M174 92L239 56V128L174 160Z"/>
+<path fill="#87953f" d="M63 62L126 26L239 56L174 92Z"/>
+<ellipse cx="128" cy="27" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="143" cy="31" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="158" cy="35" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="173" cy="39" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="188" cy="43" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="203" cy="47" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="218" cy="51" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/>
+<ellipse cx="113" cy="36" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="128" cy="40" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="143" cy="44" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="158" cy="48" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="173" cy="52" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="188" cy="56" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="203" cy="60" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/>
+<ellipse cx="98" cy="45" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="113" cy="49" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="128" cy="53" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="143" cy="57" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="158" cy="61" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="173" cy="65" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="188" cy="69" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/>
+<ellipse cx="83" cy="54" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="98" cy="58" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="113" cy="62" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="128" cy="66" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="143" cy="70" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="158" cy="74" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/><ellipse cx="173" cy="78" rx="10" ry="8" fill="#f6efc4" stroke="#d8c988"/>
+<use href="#crumb" transform="translate(126 23) rotate(0) scale(.76)"/><use href="#crumb" transform="translate(141 27) rotate(137) scale(.76)"/><use href="#crumb" transform="translate(156 31) rotate(274) scale(.76)"/><use href="#crumb" transform="translate(171 35) rotate(411) scale(.76)"/><use href="#crumb" transform="translate(186 39) rotate(548) scale(.76)"/><use href="#crumb" transform="translate(201 43) rotate(685) scale(.76)"/><use href="#crumb" transform="translate(112 32) rotate(822) scale(.76)"/><use href="#crumb" transform="translate(127 36) rotate(959) scale(.76)"/><use href="#crumb" transform="translate(142 40) rotate(1096) scale(.76)"/><use href="#crumb" transform="translate(157 44) rotate(1233) scale(.76)"/><use href="#crumb" transform="translate(172 48) rotate(1370) scale(.76)"/><use href="#crumb" transform="translate(187 52) rotate(1507) scale(.76)"/><use href="#crumb" transform="translate(98 41) rotate(1644) scale(.76)"/><use href="#crumb" transform="translate(113 45) rotate(1781) scale(.76)"/><use href="#crumb" transform="translate(128 49) rotate(1918) scale(.76)"/><use href="#crumb" transform="translate(143 53) rotate(2055) scale(.76)"/><use href="#crumb" transform="translate(158 57) rotate(2192) scale(.76)"/><use href="#crumb" transform="translate(173 61) rotate(2329) scale(.76)"/><use href="#crumb" transform="translate(84 50) rotate(2466) scale(.76)"/><use href="#crumb" transform="translate(99 54) rotate(2603) scale(.76)"/><use href="#crumb" transform="translate(114 58) rotate(2740) scale(.76)"/><use href="#crumb" transform="translate(129 62) rotate(2877) scale(.76)"/><use href="#crumb" transform="translate(144 66) rotate(3014) scale(.76)"/><use href="#crumb" transform="translate(159 70) rotate(3151) scale(.76)"/>
+<use href="#crumb" x="91" y="150"/><use href="#crumb" x="213" y="154"/><use href="#crumb" x="56" y="133"/>
+</svg>
+<h3>טירמיסו פיסטוק</h3>
+<p>שכבות בישקוטים ספוגים באספרסו, קרם מסקרפונה ופיסטוקים קלויים.</p>
+<div class="price">₪46</div>
+<button data-dish="3">יש בזה אגוזים?</button>
+<output aria-live="polite"></output>
+</article>
+</div>
+<aside id="notice" hidden>כתובת ה־Worker עדיין לא הוגדרה. תשובות השף אינן זמינות כרגע.</aside>
+</section>
+<section class="agent">
+<h2>הסוכן שלי</h2>
+<p><b>כינוי:</b> רוני &nbsp; · &nbsp; <b>תחום:</b> ניהול טכנולוגיה</p>
+<p>סוכן הבינה המלאכותית העתידי של המסעדה יענה על שאלות בנוגע למרכיבים, יבדוק אילו מנות זמינות ויעביר פניות מורכבות לצוות. לשם כך ייעזר בשלושה כלים:</p>
+<ul><li>מאגר מרכיבים ואלרגנים</li><li>מערכת לניהול מלאי</li><li>מערכת לניהול פניות לקוחות</li></ul>
+</section>
+</main>
+<footer>הדגמה אקדמית עם מתכונים בדויים. אין להסתמך על המידע לצורך החלטות בנושא אלרגיות.</footer>
+<script>
+const WORKER_URL = "https://chef-kitchen-roni.ronicohen280.workers.dev";
+const notice = document.getElementById("notice");
+notice.hidden = Boolean(WORKER_URL);
+for (const button of document.querySelectorAll("button[data-dish]")) {
+  const output = button.nextElementSibling;
+  button.addEventListener("click", async () => {
+    if (!WORKER_URL) {
+      output.textContent = notice.textContent;
+      return;
+    }
+    button.disabled = true;
+    output.textContent = "שואלים את השף…";
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 10000);
+    try {
+      const url = new URL(WORKER_URL);
+      url.searchParams.set("dish", button.dataset.dish);
+      const response = await fetch(url, { signal: controller.signal });
+      const data = await response.json();
+      if (!response.ok && typeof data.error === "string" && data.error.trim()) {
+        output.textContent = data.error;
+        return;
+      }
+      if (!response.ok || typeof data.answer !== "string" || !data.answer.trim()
+          || typeof data.nuts !== "boolean" || data.dish !== button.closest("article").querySelector("h3").textContent) {
+        throw new Error("Invalid response");
+      }
+      output.textContent = data.answer;
+    } catch {
+      output.textContent = "לא התקבלה תשובה מהשף. נסו שוב מאוחר יותר.";
+    } finally {
+      clearTimeout(timer);
+      button.disabled = false;
+    }
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa di Roni | Cloudflare Tunnel Demo</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      padding: clamp(12px, 3vw, 32px);
+      background: #fcf7e9;
+      color: #792538;
+      text-align: center;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    main {
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      padding: 32px 10px;
+      border: 1px solid #a5a17c;
+      outline: 1px solid #d7c9aa;
+      outline-offset: -7px;
+    }
+    h1 { margin: 0; font-size: clamp(36px, 10vw, 96px); font-weight: 400; letter-spacing: -.055em }
+    i { font-size: .8em }
+    p, small {
+      color: #515c36;
+      font: bold clamp(10px, 2vw, 13px)/1.6 Arial, sans-serif;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    p { margin: 6px 0 0 }
+    svg { width: min(76vw, 440px); margin: clamp(18px, 4vh, 42px) 0 }
+    h2 { margin: 0 0 1.2em; font: italic clamp(23px, 4vw, 42px)/1.2 Georgia, serif; text-wrap: balance }
+    small { display: flex; align-items: center; gap: 14px }
+    small::before, small::after { content: ""; width: 42px; height: 1px; background: #a5a17c }
+    time { font: clamp(38px, 12vw, 88px)/1.25 Georgia, serif; font-variant-numeric: tabular-nums }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 lang="it">Casa <i>di</i> Roni</h1>
+    <p>Cloudflare Tunnel Demo</p>
+    <svg viewBox="0 0 440 118" aria-hidden="true">
+      <defs>
+        <path id="cypress" d="M0 0Q-15-5 0-80Q15-5 0 0" fill="#515c36"/>
+        <pattern id="fields" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+          <path d="M0 0V9" stroke="#697344" stroke-width="4"/>
+        </pattern>
+      </defs>
+      <circle cx="254" cy="47" r="39" fill="#e6ae64"/>
+      <path fill="#d6d4a6" d="M8 104Q70 40 198 83T370 69L432 104Z"/>
+      <use href="#cypress" x="142" y="91"/>
+      <use href="#cypress" transform="translate(159 89) scale(.72)"/>
+      <use href="#cypress" transform="translate(297 94) scale(.88)"/>
+      <g stroke="#674632" stroke-width="2">
+        <path fill="#ffeac0" d="M180 91V58H224V39H259V96Z"/>
+        <path fill="#a64c34" d="M172 60L190 47H224V60ZM217 40L241 25L266 40Z"/>
+        <path fill="#515c36" d="M193 69H199V78H193ZM209 69H215V78H209ZM233 50H238V60H233ZM246 50H251V60H246ZM235 90V75A7 7 0 0 1 249 75V90Z"/>
+      </g>
+      <path fill="#a6ab70" d="M0 106Q198 57 440 106Z"/>
+      <path fill="url(#fields)" d="M0 106Q100 80 210 84L142 106Z"/>
+      <path fill="#515c36" d="M206 106Q346 61 440 106Z"/>
+      <path fill="none" stroke="#515c36" stroke-width="2" d="M71 34q7-2 12 5q5-8 12-7M99 22q5-2 9 4q3-6 9-5"/>
+    </svg>
+    <h2>You are now inside my laptop</h2>
+    <small>Local time</small>
+    <time id="clock"></time>
+  </main>
+  <script>
+    const clock = document.getElementById("clock");
+    function updateClock() {
+      clock.textContent = new Date().toTimeString().slice(0, 8);
+    }
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>
